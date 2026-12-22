@@ -1,4 +1,4 @@
-# Publicación diaria de Cárnicos El Sendero (hasta el 31 de diciembre de 2026)
+# Publicación diaria de Cárnicos El Sendero (23 al 31 de diciembre de 2026)
 
 1. Lee `calendario.json` de este repositorio (o https://raw.githubusercontent.com/carnicoselsendero-tech/sendero-media/main/calendario.json).
 2. Busca la entrada cuya `fecha` sea hoy, en hora de Colombia (America/Bogota). Si no hay entrada para hoy, no publiques nada.
