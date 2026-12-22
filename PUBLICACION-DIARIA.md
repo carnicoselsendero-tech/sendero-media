@@ -1,19 +1,19 @@
-# Publicación diaria de Cárnicos El Sendero
+# Publicación diaria de Cárnicos El Sendero (hasta el 31 de diciembre de 2026)
 
-Instrucción para la tarea programada en claude.ai/code/routines (con este repositorio, Windsor e Instagram conectados).
+1. Lee `calendario.json` de este repositorio (o https://raw.githubusercontent.com/carnicoselsendero-tech/sendero-media/main/calendario.json).
+2. Busca la entrada cuya `fecha` sea hoy, en hora de Colombia (America/Bogota). Si no hay entrada para hoy, no publiques nada.
+3. Revisa con Windsor (connector `instagram`, cuenta 17841407227911223, `get_action_history`) que ese `archivo` no se haya publicado ya. Si ya salió, no lo repitas.
+4. Publica con Windsor `execute_action` → `create_video_post` con `video_url` = https://raw.githubusercontent.com/carnicoselsendero-tech/sendero-media/main/<archivo>, `caption` exactamente como viene en el calendario y `share_to_feed: true`. Si la llamada tarda más de 60 s, no la repitas: espera 1 minuto y confírmala con `get_action_history`.
+5. Después publica la Story con `create_story` y el mismo `video_url`. El video es 9:16, así que se ve completo.
+6. Si tienes acceso al panel (artifact b833dab5-65d9-4973-9105-0b32e8ffc11c), crea `publicaciones/p<fecha sin guiones>-<archivo corto>` con pieza, fecha, estado "Publicado", caption, formato "Reel" y storyId.
+7. Termina con un resumen de 1 o 2 líneas en español.
 
-1. Lista los archivos de `reels/` y `fotos/` de este repositorio.
-2. Lee la colección `publicaciones` del panel "Centro de marketing El Sendero" (artifact b833dab5-65d9-4973-9105-0b32e8ffc11c). Revisa también Instagram con Windsor (cuenta 17841407227911223, últimos 14 días) para no repetir.
-3. Elige UNA pieza que no se haya publicado, en este orden: Contramuslo Navidad (72), carrusel "¿Por qué somos tu mejor opción?" (72, solo con la ortografía corregida), Chuzos asado (70), Pechuga WhatsApp (68), "Haz tu pedido" (65), WhatsApp 2:39 (65), WhatsApp 1:44 (62), WhatsApp 1:57 (60), y piezas nuevas de 75 o más. NUNCA el carrusel de tocineta hecho con IA ni el video horizontal de Gemini. Si el nombre del archivo no deja claro qué es, no la publiques.
-4. Si no hay nada nuevo, no publiques nada.
-5. Video de más de 60 s o que no sea 9:16: conviértelo con ffmpeg (H.264 + AAC, faststart) y súbelo a este repositorio antes de usarlo. Imágenes en JPG.
-6. Texto NUEVO para cada publicación, dirigido a negocios (carnicerías, autoservicios, supermercados, restaurantes, distribuidores), con WhatsApp 318 801 1909. Se permite "registro INVIMA" y "hecho en Antioquia". Prohibido: número de registro, gramajes, "sin desperdicio", afirmaciones de salud y la palabra "parce".
-7. Publica con Windsor usando el enlace https://raw.githubusercontent.com/carnicoselsendero-tech/sendero-media/main/<ruta>. Después publica la Story con el mismo video, completa y sin recortes. Facebook se comparte solo.
-8. Anota en `publicaciones`: pieza, fecha, estado Publicado, caption, mediaId y storyId.
-9. Resumen de 2 líneas para el dueño, en español.
+Reglas: no cambies el texto del calendario. Nunca publiques algo que no esté en el calendario. Nunca uses la palabra "parce", números de registro INVIMA, gramajes ni "sin desperdicio".
 
 ## Ya publicado
 - 2026-12-17 Carrusel de chuzos navideños
 - 2026-12-19 Reel tocineta ahumada (lo subió el dueño)
 - 2026-12-20 Reel filete de pollo (lo subió el dueño)
-- 2026-12-22 Reel Calidad certificada Invima (`reels/2026-12-22-invima.mp4`) + Story
+- 2026-12-22 Reel Calidad certificada Invima + Story
+- 2026-12-22 Reel Filete de Contramuslo Navidad + Story
+- 2026-12-22 Reel Pechuga "El primer diciembre de Lucía" + Story
